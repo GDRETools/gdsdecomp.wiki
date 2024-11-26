@@ -1,4 +1,6 @@
-Groundwork, figure out the answers to these questions:
+## Groundwork
+
+We need to figure out the answers to these questions before any attempt to implement conversion of the resource:
 
 1) What is the format of the imported resources in the game .PCK? (This would be the *destination format*)
  - In this case, InkB
@@ -21,8 +23,8 @@ Groundwork, figure out the answers to these questions:
 10) How do the imported resources make it into a game?
  - In the case of Until Then, it appears that the .inkb files are placed in directly into the game's source tree, and the game is built with the resources included.
 
-To figure out the above questions, it's best to poke around at various places:
-
+## Community Resources:
+To figure out the above questions, it's best to poke around at various places
 1) The resource's discord or other chat channel, if available:
  - Inkle has a discord here: https://discord.gg/Wq4cUY44
 2) The source code repository for the plugin/editor for the resource:
@@ -32,7 +34,7 @@ To figure out the above questions, it's best to poke around at various places:
  - ink, the original C# plugin: https://github.com/inkle/ink
 
 
-Next steps:
+## Next steps:
   - Create a Godot project to test the process of creating a game using this custom resource
     - In our case, we don't need to do this, because the destination format is copied directly to the source tree of the game and there are no intermediate steps like importing the resource into the game engine.
   - Figure out how to convert the destination format to the intermediary formats, if any:
