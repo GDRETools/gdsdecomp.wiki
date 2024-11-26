@@ -4,21 +4,21 @@ Groundwork, figure out the answers to these questions:
  - In this case, InkB
 2) Is there any description of that file format available online?
  - Yes, see https://github.com/JBenda/inkcpp/wiki/InkBIN-File-Structure
- b) If no, is there source code available that would provide a clue into how it is structured?
+3) If no, is there source code available that would provide a clue into how it is structured?
    - Yes, see https://github.com/JBenda/inkcpp/blob/8210a4163ccf33321ba602a4f12cde274ce0ca40/inkcpp_compiler/binary_emitter.cpp#L222
-3) Is there a custom editor for these sorts of files?
+4) Is there a custom editor for these sorts of files?
  - Yes, see https://www.inklestudios.com/ink/
-4) What format does that original editor save the files in? (This would be the *source format*)
+5) What format does that original editor save the files in? (This would be the *source format*)
  - .ink
-5) Is there any documentation on how the source format is structured?
+6) Is there any documentation on how the source format is structured?
  - Yes, see https://github.com/inkle/ink/blob/master/Documentation/WritingWithInk.md
-6) What is the workflow for converting those files to the game's format?
+7) What is the workflow for converting those files to the game's format?
  - Export the .ink file to InkJSON using the inky editor, then convert the InkJSON to .inkb using the ink compiler, located at https://github.com/inkle/ink/releases/tag/v.1.2.0
-7) Are there any intermediary resource formats involved in the above process?
+8) Are there any intermediary resource formats involved in the above process?
  - Yes, .json
-8) If so, is there any documentation on how the intermediary resource formats are structured?
+9) If so, is there any documentation on how the intermediary resource formats are structured?
  - Yes, see https://github.com/inkle/ink/blob/master/Documentation/ink_JSON_runtime_format.md
-9) How do the imported resources make it into a game?
+10) How do the imported resources make it into a game?
  - In the case of Until Then, it appears that the .inkb files are placed in directly into the game's source tree, and the game is built with the resources included.
 
 Next steps:
