@@ -10,10 +10,10 @@ Groundwork, figure out the answers to these questions:
  - .ink
 5) What is the workflow for converting those files to the game's format?
  - Export the .ink file to InkJSON using the inky editor, then convert the InkJSON to .inkb using the ink compiler, located at https://github.com/inkle/ink/releases/tag/v.1.2.0
-6) Are there any intermediary resource formats involved?
+6) Are there any intermediary resource formats involved in the above process?
  - Yes, .json
-6) How do the imported resources make it into a game?
- - In the case of Until Then, it appears that the .inkb files are placed in the game's resources folder, and the game is built with the resources included.
+7) How do the imported resources make it into a game?
+ - In the case of Until Then, it appears that the .inkb files are placed in directly into the game's source tree, and the game is built with the resources included.
 
 Next steps:
   - Create a Godot project to test the process of creating a game using this custom resource
