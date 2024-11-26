@@ -21,6 +21,17 @@ Groundwork, figure out the answers to these questions:
 10) How do the imported resources make it into a game?
  - In the case of Until Then, it appears that the .inkb files are placed in directly into the game's source tree, and the game is built with the resources included.
 
+To figure out the above questions, it's best to poke around at various places:
+
+1) The resource's discord or other chat channel, if available:
+ - Inkle has a discord here: https://discord.gg/Wq4cUY44
+2) The source code repository for the plugin/editor for the resource:
+ - Inkle has repositories here:
+ - inkcpp, the plugin/compiler: https://github.com/JBenda/inkcpp
+ - inky, the electron editor: https://github.com/inkle/inky
+ - ink, the original C# plugin: https://github.com/inkle/ink
+
+
 Next steps:
   - Create a Godot project to test the process of creating a game using this custom resource
     - In our case, we don't need to do this, because the destination format is copied directly to the source tree of the game and there are no intermediate steps like importing the resource into the game engine.
