@@ -8,11 +8,15 @@ Groundwork, figure out the answers to these questions:
  - Yes, see https://www.inklestudios.com/ink/
 4) What format does that original editor save the files in? (This would be the *source format*)
  - .ink
-5) What is the workflow for converting those files to the game's format?
+5) Is there any documentation on how the source format is structured?
+ - Yes, see https://github.com/inkle/ink/blob/master/Documentation/WritingWithInk.md
+6) What is the workflow for converting those files to the game's format?
  - Export the .ink file to InkJSON using the inky editor, then convert the InkJSON to .inkb using the ink compiler, located at https://github.com/inkle/ink/releases/tag/v.1.2.0
-6) Are there any intermediary resource formats involved in the above process?
+7) Are there any intermediary resource formats involved in the above process?
  - Yes, .json
-7) How do the imported resources make it into a game?
+8) If so, is there any documentation on how the intermediary resource formats are structured?
+ - Yes, see https://github.com/inkle/ink/blob/master/Documentation/ink_JSON_runtime_format.md
+9) How do the imported resources make it into a game?
  - In the case of Until Then, it appears that the .inkb files are placed in directly into the game's source tree, and the game is built with the resources included.
 
 Next steps:
