@@ -4,6 +4,8 @@ Groundwork, figure out the answers to these questions:
  - In this case, InkB
 2) Is there any description of that file format available online?
  - Yes, see https://github.com/JBenda/inkcpp/wiki/InkBIN-File-Structure
+ b) If no, is there source code available that would provide a clue into how it is structured?
+   - Yes, see https://github.com/JBenda/inkcpp/blob/8210a4163ccf33321ba602a4f12cde274ce0ca40/inkcpp_compiler/binary_emitter.cpp#L222
 3) Is there a custom editor for these sorts of files?
  - Yes, see https://www.inklestudios.com/ink/
 4) What format does that original editor save the files in? (This would be the *source format*)
